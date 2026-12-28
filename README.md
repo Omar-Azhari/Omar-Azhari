@@ -15,6 +15,7 @@ I built each of these myself, from idea to tested, working software.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [SiteRun](https://github.com/Omar-Azhari/siterun) | Construction equipment hire marketplace with web, Android and iOS apps | React, TypeScript, Supabase, Stripe, Capacitor |
+| [ClientFlow](https://github.com/Omar-Azhari/clientflow) | Client operations app for photographers and small studios, from enquiry and quote to booking, invoices and payment | Next.js, NestJS, TypeScript, PostgreSQL, Playwright |
 | [Realm of Scholars](https://github.com/Omar-Azhari/realm-of-scholars) | 3D study RPG that turns uni subjects into quests, with AI-generated lectures. Showing at the La Trobe Campus IT Expo, Nov 2026 | React Three Fiber, TypeScript, Claude API, Unity 6, C# |
 | [BESTFAB Atlas](https://github.com/Omar-Azhari/bestfab-atlas) | 3D steel fabrication viewer that reads Tekla IFC models down to every bolt | React, TypeScript, three.js, web-ifc |
 | [iPadel website](https://github.com/Omar-Azhari/ipadel-website) | Custom Shopify theme, SEO and product data for a Melbourne padel club | Shopify Liquid, CSS, JavaScript |
