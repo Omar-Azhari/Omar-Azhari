@@ -16,6 +16,7 @@ I built each of these myself, from idea to tested, working software.
 | --- | --- | --- |
 | [SiteRun](https://github.com/Omar-Azhari/siterun) | Construction equipment hire marketplace with web, Android and iOS apps | React, TypeScript, Supabase, Stripe, Capacitor |
 | [ClientFlow](https://github.com/Omar-Azhari/clientflow) | Client operations app for photographers and small studios, from enquiry and quote to booking, invoices and payment | Next.js, NestJS, TypeScript, PostgreSQL, Playwright |
+| [Ledger](https://github.com/Omar-Azhari/ledger) | Double-entry transaction engine with an operator workbench for risk review, event tracing and statement reconciliation (sandbox, simulated funds) | Java, Spring Boot, PostgreSQL, Kafka, React, TypeScript |
 | [Realm of Scholars](https://github.com/Omar-Azhari/realm-of-scholars) | 3D study RPG that turns uni subjects into quests, with AI-generated lectures. Showing at the La Trobe Campus IT Expo, Nov 2026 | React Three Fiber, TypeScript, Claude API, Unity 6, C# |
 | [BESTFAB Atlas](https://github.com/Omar-Azhari/bestfab-atlas) | 3D steel fabrication viewer that reads Tekla IFC models down to every bolt | React, TypeScript, three.js, web-ifc |
 | [iPadel website](https://github.com/Omar-Azhari/ipadel-website) | Custom Shopify theme, SEO and product data for a Melbourne padel club | Shopify Liquid, CSS, JavaScript |
@@ -24,7 +25,7 @@ I built each of these myself, from idea to tested, working software.
 
 **Languages:** Python, TypeScript, JavaScript, Java, C#, SQL
 **Front end:** React, Next.js, Tailwind CSS, three.js, Unity
-**Back end and data:** FastAPI, NestJS, Supabase (Postgres), MongoDB, Stripe
+**Back end and data:** FastAPI, NestJS, Spring Boot, Supabase (Postgres), PostgreSQL, Kafka, MongoDB, Stripe
 **AI and vision:** OpenCV, YOLO, InsightFace, Claude API
 **Testing and tools:** Vitest, Playwright, Git, Vercel
 
