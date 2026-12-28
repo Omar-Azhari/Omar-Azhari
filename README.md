@@ -1,35 +1,45 @@
-# Hi, I'm Omar Al Azhari
+# Omar Al Azhari
 
-Software Engineering student at La Trobe University in Melbourne, graduating at the end of 2027. I like taking an idea all the way to something people can use, and I test what I ship.
+I'm an IT graduate from La Trobe University, based in Melbourne. I completed my Bachelor of Information Technology (Software Engineering) in 2026 and have experience in web development, software engineering and applied computer vision.
 
-**Right now**
-- **AI Engineer Intern at Mai Valley:** live computer-vision monitoring with YOLO, OpenCV, InsightFace and FastAPI, feeding a React/Next.js dashboard.
-- **Web Developer / Administrator at iPadel Melbourne:** I built and maintain the club's custom Shopify theme ([ipadel.au](https://ipadel.au)).
-- **Open to** part-time roles now and graduate roles from 2028: full-stack, AI and computer vision, or web/Shopify development.
+I'm looking for a full-time junior software engineering, web development or application support role.
 
-## Projects
+## Experience
 
-I built each of these myself, from idea to tested, working software.
+- **Mai Valley, AI Engineering Intern:** Developed FastAPI endpoints and integrated computer vision events from camera streams into a React dashboard. Worked with Python, YOLO, OpenCV and MongoDB.
+- **iPadel Melbourne, Web Developer / Administrator:** Built and maintained an e-commerce website using Shopify, Liquid and JavaScript. Previously supported WordPress and WooCommerce.
+- **Skyledge, Software Engineering Intern:** Worked on Python automation, Java features and web interfaces for internal applications.
 
+## Selected projects
 
-| Project | What it is | Stack |
+| Project | Description | Technologies |
 | --- | --- | --- |
-| [SiteRun](https://github.com/Omar-Azhari/siterun) | Construction equipment hire marketplace with web, Android and iOS apps | React, TypeScript, Supabase, Stripe, Capacitor |
-| [ClientFlow](https://github.com/Omar-Azhari/clientflow) | Client operations app for photographers and small studios, from enquiry and quote to booking, invoices and payment | Next.js, NestJS, TypeScript, PostgreSQL, Playwright |
-| [Ledger](https://github.com/Omar-Azhari/ledger) | Double-entry transaction engine with an operator workbench for risk review, event tracing and statement reconciliation (sandbox, simulated funds) | Java, Spring Boot, PostgreSQL, Kafka, React, TypeScript |
-| [CodePilot](https://github.com/Omar-Azhari/codepilot) | Pull request review workbench for TypeScript and JavaScript repos. It parses each commit with the TypeScript compiler API, runs documented static-analysis rules and pins every finding to the lines it came from | Python, FastAPI, PostgreSQL, TypeScript, Next.js, Playwright |
-| [Dispatch](https://github.com/Omar-Azhari/dispatch) | Real-time delivery coordination with a dispatcher dashboard, an offline-first driver app and a route planner (simulated drivers and orders) | Go, PostgreSQL, PostGIS, Redis, React, TypeScript, Expo |
-| [Sentinel](https://github.com/Omar-Azhari/sentinel) | Uptime monitoring and incident management with regional check workers, alert routing and public status pages | Go, PostgreSQL, Redis Streams, React, TypeScript, Docker |
-| [Realm of Scholars](https://github.com/Omar-Azhari/realm-of-scholars) | 3D study RPG that turns uni subjects into quests, with AI-generated lectures. Showing at the La Trobe Campus IT Expo, Nov 2026 | React Three Fiber, TypeScript, Claude API, Unity 6, C# |
-| [BESTFAB Atlas](https://github.com/Omar-Azhari/bestfab-atlas) | 3D steel fabrication viewer that reads Tekla IFC models down to every bolt | React, TypeScript, three.js, web-ifc |
-| [iPadel website](https://github.com/Omar-Azhari/ipadel-website) | Custom Shopify theme, SEO and product data for a Melbourne padel club | Shopify Liquid, CSS, JavaScript |
+| [PayCore](https://github.com/Omar-Azhari/paycore) | Simulated merchant payments, refunds and settlement reconciliation | C#, ASP.NET Core, React, PostgreSQL, FastAPI |
+| [Ledger](https://github.com/Omar-Azhari/ledger) | Double-entry transaction and reconciliation sandbox | Java, Spring Boot, PostgreSQL, Kafka, React |
+| [DocuMind](https://github.com/Omar-Azhari/documind) | Document extraction, review and evidence-linked search | Python, FastAPI, PostgreSQL, Next.js |
+| [CodePilot](https://github.com/Omar-Azhari/codepilot) | Static analysis and pull request review for TypeScript and JavaScript | Python, FastAPI, TypeScript, Next.js |
+| [ClientFlow](https://github.com/Omar-Azhari/clientflow) | Enquiries, quotes, bookings and invoice management for small businesses | Next.js, NestJS, PostgreSQL |
+| [iPadel website](https://github.com/Omar-Azhari/ipadel-website) | Commercial e-commerce website case study | Shopify, Liquid, JavaScript, WordPress |
 
-## Tech I use
+## Other projects
 
-**Languages:** Python, TypeScript, JavaScript, Java, Go, C#, SQL
-**Front end:** React, Next.js, Tailwind CSS, three.js, Unity
-**Back end and data:** FastAPI, NestJS, Spring Boot, Supabase (Postgres), PostgreSQL, PostGIS, Redis, Kafka, MongoDB, Stripe
-**AI and vision:** OpenCV, YOLO, InsightFace, Claude API
-**Testing and tools:** Vitest, Playwright, Docker, GitHub Actions, Git, Vercel
+- [Dispatch](https://github.com/Omar-Azhari/dispatch): Delivery coordination demo with a dispatcher dashboard and offline driver client.
+- [Sentinel](https://github.com/Omar-Azhari/sentinel): Uptime monitoring, incident tracking and status pages.
+- [BESTFAB Atlas](https://github.com/Omar-Azhari/bestfab-atlas): 3D fabrication model viewer and workshop management pilot.
+- [Jarvis](https://github.com/Omar-Azhari/jarvis): Python voice assistant with local speech recognition and integrations.
+- [Realm of Scholars](https://github.com/Omar-Azhari/realm-of-scholars): University study project built with React and Unity.
+- SiteRun: Equipment hire marketplace with React, TypeScript, Supabase, Stripe and Capacitor.
 
-[LinkedIn](https://www.linkedin.com/in/omar-al-azhari-028a6a203) · omar.alazhari.05@gmail.com
+Personal portfolio projects use demo or synthetic data where noted. See each repository for setup instructions, testing and known limitations.
+
+## Technical skills
+
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS
+- **Backend:** Python, FastAPI, REST APIs, SQL, PostgreSQL, MongoDB
+- **Additional project experience:** C#, ASP.NET Core, Java, Spring Boot, Go, Redis, Kafka
+- **Tools:** Git, GitHub Actions, Docker, Vitest, Playwright
+- **E-commerce:** Shopify, Liquid, WordPress, WooCommerce
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/omar-al-azhari-028a6a203) | [Email](mailto:omar.alazhari.05@gmail.com)
