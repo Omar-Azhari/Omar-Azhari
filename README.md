@@ -24,7 +24,7 @@ I built each of these myself, from idea to tested, working software.
 
 **Languages:** Python, TypeScript, JavaScript, Java, C#, SQL
 **Front end:** React, Next.js, Tailwind CSS, three.js, Unity
-**Back end and data:** FastAPI, Supabase (Postgres), MongoDB, Stripe
+**Back end and data:** FastAPI, NestJS, Supabase (Postgres), MongoDB, Stripe
 **AI and vision:** OpenCV, YOLO, InsightFace, Claude API
 **Testing and tools:** Vitest, Playwright, Git, Vercel
 
