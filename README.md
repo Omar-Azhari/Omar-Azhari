@@ -32,6 +32,4 @@ I built each of these myself, from idea to tested, working software.
 **AI and vision:** OpenCV, YOLO, InsightFace, Claude API
 **Testing and tools:** Vitest, Playwright, Docker, GitHub Actions, Git, Vercel
 
-I use AI coding tools to work faster, and I review and test every change before it's committed.
-
 [LinkedIn](https://www.linkedin.com/in/omar-al-azhari-028a6a203) · omar.alazhari.05@gmail.com
